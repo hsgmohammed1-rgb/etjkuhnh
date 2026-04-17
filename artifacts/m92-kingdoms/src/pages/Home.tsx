@@ -133,7 +133,7 @@ export default function Home() {
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="space-y-4 relative before:absolute before:inset-y-0 before:right-6 before:w-[2px] before:bg-primary/20">
-              {activity?.map((item, index) => (
+              {Array.isArray(activity) && activity.map((item, index) => (
                 <motion.div 
                   key={item.id}
                   initial={{ opacity: 0, x: 20 }}
